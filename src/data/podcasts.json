@@ -19,14 +19,14 @@
     "title": "Overnight Market Brief - Bridging the Global Gap. Daily.",
     "playlistId": "PLGCn6qEqsSjsqYxnsy7ASl-nmZsUq1J5V",
     "description": "While North America sleeps, the global economy keeps moving. Overnight Market Brief is your essential pre-market digest, designed for traders, serious investors, and professionals who need to hit the ground running.\nMost North American investors miss 50% of the market story because it happens in Tokyo, Hong Kong, and London. We bridge that gap. Every morning at 8:00 AM ET, we deliver a concise, data-driven breakdown and full global picture in under 10 minutes, just in time for your morning commute.",
-    "latestSummary": "The system is unable to generate an Overnight Market Brief due to missing data. Specifically, crucial market information – including US futures, prior US closes, Treasury yields, commodities, and international indices – are flagged as “Data unavailable.” The system’s core function relies on accurate, verified numerical data to produce a reliable market report. Without these figures, it cannot fulfill its purpose of reporting actual market movements with precision.  The user is instructed to supply the complete and verified market scoreboard data for the brief to be created successfully. This ensures the accuracy and value of the broadcast’s market analysis.",
+    "latestSummary": "Due to a lack of essential market data, the Overnight Market Brief cannot be generated. Specifically, crucial information such as US futures, prior cash closes for the S&P 500 and Nasdaq 100, Treasury yields, commodity prices, and international market performance is currently missing. Furthermore, there are no overnight market headlines or economic news feeds available.\n\nConsequently, a comprehensive and accurate market summary is impossible to produce. The system requires verified market scoreboard figures and relevant news to contextualize the data and explain its significance. Without this foundational information, any attempt to summarize would be unreliable and fail to meet the prompt’s stringent accuracy standards.",
     "tags": [
       "Macro",
       "Trading",
       "Forex",
       "PreMarket"
     ],
-    "lastUpdated": "11/27/2026"
+    "lastUpdated": "11/30/2026"
   },
   {
     "id": "post-market-recap",
