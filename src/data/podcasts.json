@@ -19,14 +19,14 @@
     "title": "Overnight Market Brief - Bridging the Global Gap. Daily.",
     "playlistId": "PLGCn6qEqsSjsqYxnsy7ASl-nmZsUq1J5V",
     "description": "While North America sleeps, the global economy keeps moving. Overnight Market Brief is your essential pre-market digest, designed for traders, serious investors, and professionals who need to hit the ground running.\nMost North American investors miss 50% of the market story because it happens in Tokyo, Hong Kong, and London. We bridge that gap. Every morning at 8:00 AM ET, we deliver a concise, data-driven breakdown and full global picture in under 10 minutes, just in time for your morning commute.",
-    "latestSummary": "Due to a lack of essential market data, the Overnight Market Brief cannot be generated. Specifically, crucial information such as US futures, prior cash closes for the S&P 500 and Nasdaq 100, Treasury yields, commodity prices, and international market performance is currently missing. Furthermore, there are no overnight market headlines or economic news feeds available.\n\nConsequently, a comprehensive and accurate market summary is impossible to produce. The system requires verified market scoreboard figures and relevant news to contextualize the data and explain its significance. Without this foundational information, any attempt to summarize would be unreliable and fail to meet the prompt’s stringent accuracy standards.",
+    "latestSummary": "Early trading on December 1, 2026, shows positive sentiment in US stock futures, largely due to a stabilizing AI market. S&P 500 and Nasdaq 100 futures are up, reflecting an upbeat overnight session. However, the bond market is experiencing volatility as the 10-Year Treasury Yield has surpassed 5%, impacting borrowing costs for consumers and potentially diminishing the appeal of growth stocks.\n\nAsian markets present a mixed picture: Japan’s Nikkei 225 rose while Hong Kong's Hang Seng Index declined, and Shanghai Composite also saw a decrease. The US Dollar Index weakened slightly, and WTI Crude Oil futures jumped significantly, contributing to inflationary concerns.\n\nKey economic data releases are anticipated throughout the day, including the US Manufacturing PMI at 9:45 AM Eastern and the JOLTS Job Openings report at 10:00 AM Eastern. These reports will be closely watched for their potential impact on inflation expectations and overall economic outlook. Investors should monitor these developments as they could influence bond yields and corporate earnings forecasts.",
     "tags": [
       "Macro",
       "Trading",
       "Forex",
       "PreMarket"
     ],
-    "lastUpdated": "11/30/2026"
+    "lastUpdated": "12/1/2026"
   },
   {
     "id": "post-market-recap",
