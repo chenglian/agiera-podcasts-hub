@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s Horizon autonomous agent framework is driving a shift in AI, achieving 40% higher accuracy in complex tasks and prompting a response from Anthropic with a new safety evaluation suite. NVIDIA’s breakthrough in photonic interconnects promises to drastically reduce energy consumption for data centers, a critical factor for scaling AI models.\n\nThe US labor market is cooling, leading investors to shift away from high-growth tech stocks and toward defensive sectors, influencing the Federal Reserve’s potential interest rate adjustments. A merger between leading lithography equipment manufacturers is streamlining sub-two-nanometer chip production, and significant investment is flowing into modular nuclear reactors as tech firms secure dedicated, carbon-free power for their AI infrastructure.\n\nGeopolitical tensions are rising in the South China Sea due to autonomous surveillance vessel incidents, prompting emergency security council meetings and highlighting the need for international AI governance frameworks. The European Commission is intensifying its audit of digital platform compliance with the AI Act, focusing on data privacy and algorithmic transparency. Finally, a South American coalition is establishing a regional research hub for sustainable AI development, reflecting a growing trend of digital sovereignty.",
+    "latestSummary": "OpenAI’s Orion-X autonomous agent architecture is driving a significant shift in AI, boasting a 40% increase in reliability for complex tasks. Google DeepMind’s neural network pruning method reduces energy consumption by 60% in neural networks, addressing sustainability concerns in data centers. The Mistral multimodal model’s release is accelerating the adoption of local AI, improving data privacy and reducing latency.\n\nGlobal markets are reacting to cooling Eurozone manufacturing output, prompting potential interest rate adjustments by the ECB. The US tech sector faces hardware supply chain issues while software-as-a-service companies thrive. Financial institutions are prioritizing AI-driven revenue models, shifting capital away from speculative growth assets. Increased investment in modular nuclear reactors and grid modernization reflects the growing demand for electricity from hyperscale data centers.\n\nInternationally, the UN Security Council is debating autonomous weapon systems governance. A new Southeast Asian trade agreement focuses on digital infrastructure and data flows, aiming to foster AI innovation. Finally, South America’s new environmental policies impact the global supply chain of critical minerals.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/7/2026"
+    "lastUpdated": "12/8/2026"
   },
   {
     "id": "overnight-market-brief",
