@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s launch of the Operator autonomous agent framework is reshaping the AI landscape, particularly impacting software-as-a-service pricing. Google DeepMind’s breakthrough in long-context reasoning promises accelerated AI adoption in legal and medical fields. A consortium of hardware manufacturers is standardizing chiplet interconnects, signaling a shift toward energy-efficient, modular AI accelerators.\n\nGlobal markets are adjusting to reduced expectations for first-quarter rate cuts, with hardware benefiting and software facing pressure. Crude oil prices stabilized amidst supply chain concerns, while retail spending remains resilient with a focus on value. Venture capital is heavily invested in deep-tech and infrastructure, with a decline in funding for consumer-facing AI.\n\nDiplomatic tensions in the South China Sea escalated due to autonomous surveillance vessel incidents, prompting calls for regulation. The European Commission finalized its AI regulatory package, challenging foreign dominance. South America established a digital infrastructure partnership, prioritizing technological sovereignty. The international community will discuss AI-driven carbon tracking at the upcoming climate summit.",
+    "latestSummary": "OpenAI’s new autonomous agent framework, Horizon, is a major tech story, demonstrating reduced hallucination rates and shifting AI development away from chat interfaces. Google DeepMind’s synthetic data training method addresses the data exhaustion problem, potentially accelerating LLM development. NVIDIA’s new interconnect architecture for liquid-cooled data centers is crucial for scaling AI, focusing on energy and thermal management.\n\nIn business, rising inflation is impacting Federal Reserve interest rate expectations and causing volatility in cloud provider stocks. The rise of autonomous agents is disrupting the SaaS model, pushing towards outcome-based pricing. The energy sector is booming due to increased demand from AI data centers, blurring the lines between energy and technology infrastructure.\n\nGeopolitically, tensions in the South China Sea have escalated, prompting international calls for de-escalation. The EU finalized strict regulations for high-risk AI in public infrastructure, setting a global standard. Finally, a climate resilience summit concluded with a tentative agreement on a global fund for transitioning to carbon-neutral industries, highlighting the role of technology in environmental monitoring.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/9/2026"
+    "lastUpdated": "12/10/2026"
   },
   {
     "id": "overnight-market-brief",
