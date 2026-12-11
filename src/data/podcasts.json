@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new autonomous agent framework, Horizon, is a major tech story, demonstrating reduced hallucination rates and shifting AI development away from chat interfaces. Google DeepMind’s synthetic data training method addresses the data exhaustion problem, potentially accelerating LLM development. NVIDIA’s new interconnect architecture for liquid-cooled data centers is crucial for scaling AI, focusing on energy and thermal management.\n\nIn business, rising inflation is impacting Federal Reserve interest rate expectations and causing volatility in cloud provider stocks. The rise of autonomous agents is disrupting the SaaS model, pushing towards outcome-based pricing. The energy sector is booming due to increased demand from AI data centers, blurring the lines between energy and technology infrastructure.\n\nGeopolitically, tensions in the South China Sea have escalated, prompting international calls for de-escalation. The EU finalized strict regulations for high-risk AI in public infrastructure, setting a global standard. Finally, a climate resilience summit concluded with a tentative agreement on a global fund for transitioning to carbon-neutral industries, highlighting the role of technology in environmental monitoring.",
+    "latestSummary": "OpenAI’s new Horizon AI model is generating significant buzz with a 40% improvement in coding tasks and reduced hallucinations. Simultaneously, Google DeepMind’s breakthrough in solid-state electrolytes could accelerate battery technology by eighteen months. The European Union’s AI Office is increasing regulatory pressure on foundation model providers, mandating transparency regarding training data used for fine-tuning by early 2027.\n\nFinancial markets are reacting to diminished expectations of early 2027 rate cuts, leading to rising treasury yields and a sell-off in semiconductor stocks. The semiconductor industry is adjusting to geopolitical shifts, while volatility in the energy sector, stemming from a failed production quota summit, is impacting inflation-sensitive industries.\n\nGeopolitically, diplomatic efforts are underway in the Middle East to stabilize maritime trade routes, and the EU is finalizing a defense-industrial strategy. Finally, a South American trade bloc is securing funding for infrastructure projects focused on digital connectivity and renewable energy.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/10/2026"
+    "lastUpdated": "12/11/2026"
   },
   {
     "id": "overnight-market-brief",
