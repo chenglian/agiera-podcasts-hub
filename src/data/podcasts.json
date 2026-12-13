@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s Orion-R model, with its reduced hallucination rates and autonomous agent capabilities, is reshaping the AI landscape. Google DeepMind’s energy-efficient inference technology addresses growing environmental concerns within the industry. A new high-bandwidth memory standard, spearheaded by NVIDIA and TSMC, is poised to drive the development of sovereign AI clouds.\n\nThe Federal Reserve’s shift to a more aggressive interest rate stance reflects volatility in the technology sector, leading to consolidation among AI startups through mergers and acquisitions by larger tech giants. Oil prices rose due to Middle East supply chain disruptions and increased data center power demands.\n\nGeopolitical tensions surrounding AI governance have intensified, with disagreements over safety standards and potential data sovereignty laws. The UN is convening a summit to combat AI-driven disinformation campaigns ahead of upcoming elections, focusing on a global verification protocol. These developments highlight the complex interplay between technological innovation, economic policy, and international relations.",
+    "latestSummary": "OpenAI’s Project Horizon, a new autonomous reasoning AI, has achieved a 40% reduction in hallucinations, alongside Google DeepMind’s open-access federated learning framework for edge devices. This marks a significant shift in AI development, particularly concerning data privacy and model training.\n\nThe Federal Reserve’s decision to maintain interest rates through 2027 triggered a sell-off in tech stocks, while the CloudScale and DataNexus merger created a dominant force in the cloud infrastructure market, anticipating aggressive pricing strategies.\n\nGeopolitical tensions escalated in the South China Sea following a maritime incident involving autonomous vessels, prompting a UN Security Council session. Simultaneously, the EU delayed carbon emission mandates due to economic concerns, and a new South American trade agreement streamlined critical mineral exports, reshaping global supply chains.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/12/2026"
+    "lastUpdated": "12/13/2026"
   },
   {
     "id": "overnight-market-brief",
