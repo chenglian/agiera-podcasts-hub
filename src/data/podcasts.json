@@ -33,14 +33,14 @@
     "title": "Post-market Recap",
     "playlistId": "PLGCn6qEqsSjsQB6YQo3dbb3bpyWZ0t5FC",
     "description": "Did the market \"rally into the close\" or \"fade the open\"? The Post-Market Recap goes beyond the green and red arrows to analyze the structure of the trading day. This daily briefing dissects the inter-market correlations that drove the session.\nEvery afternoon, we cover:\nMacro Causality: Connecting the dots between the 10-Year Yield, the Dollar Index, and Equities.\nTech & AI Pulse: A dedicated segment on the semiconductor ecosystem and Big Tech performance.\nMarket Breadth: Analyzing Volatility (VIX) and Sector Rotation to gauge genuine institutional sentiment.\nClosing Catalysts: Identifying the specific news and data that triggered late-day reversals.",
-    "latestSummary": "The market concluded the week with a mixed performance on Friday, December 11, 2026. The S&P 500 gained 0.3%, while the Nasdaq 100 rose 1.3% to 26,312, driven by a strong tech sector, particularly Meta Platforms which jumped nearly 6%. The Dow Jones Industrial Average declined by 0.3% to 48,994. Trading volume was light, indicating investor caution.\n\nA significant drop in oil prices – down 6% to $76.98 – negatively impacted the energy sector, with XLE falling nearly 5%, and subsequently affected utilities. The 10-Year Treasury yield decreased to 4.88 percent. Despite a mixed performance among Big Tech companies, Nvidia and Amazon finished in positive territory.\n\nInvestor attention remains focused on inflation data and the Federal Reserve’s future policy decisions, alongside upcoming Bank of England announcements. The VIX, a measure of market volatility, decreased, reflecting a reduction in fear.",
+    "latestSummary": "The major U.S. indices experienced a negative close on Monday, December 14, 2026, with the S&P 500, Nasdaq 100, and Dow Jones all declining significantly. The cautious mood was reflected in a surge of the VIX, indicating heightened investor fear. The day’s trading was characterized by a lack of buying interest, driven by a tug-of-war between falling Treasury yields and a rising U.S. Dollar Index.\n\nThe “Magnificent 7” tech stocks saw mixed performance, with Meta Platforms, Nvidia, and Microsoft experiencing substantial losses, while Tesla rose sharply. The Utilities sector provided a rare positive, offering investors a defensive haven. Traders are anticipating a potential “rate-hike blitz” by global central banks and will be closely monitoring the UK’s inflation data release tomorrow. The market’s focus remains on the dollar’s reaction to these interest rate changes.",
     "tags": [
       "PostMarket",
       "Earnings",
       "TechnicalAnalysis",
       "Finance"
     ],
-    "lastUpdated": "12/11/2026"
+    "lastUpdated": "12/14/2026"
   },
   {
     "id": "geopolitical-updates",
