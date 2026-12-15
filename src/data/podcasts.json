@@ -33,14 +33,14 @@
     "title": "Post-market Recap",
     "playlistId": "PLGCn6qEqsSjsQB6YQo3dbb3bpyWZ0t5FC",
     "description": "Did the market \"rally into the close\" or \"fade the open\"? The Post-Market Recap goes beyond the green and red arrows to analyze the structure of the trading day. This daily briefing dissects the inter-market correlations that drove the session.\nEvery afternoon, we cover:\nMacro Causality: Connecting the dots between the 10-Year Yield, the Dollar Index, and Equities.\nTech & AI Pulse: A dedicated segment on the semiconductor ecosystem and Big Tech performance.\nMarket Breadth: Analyzing Volatility (VIX) and Sector Rotation to gauge genuine institutional sentiment.\nClosing Catalysts: Identifying the specific news and data that triggered late-day reversals.",
-    "latestSummary": "The major U.S. indices experienced a negative close on Monday, December 14, 2026, with the S&P 500, Nasdaq 100, and Dow Jones all declining significantly. The cautious mood was reflected in a surge of the VIX, indicating heightened investor fear. The day’s trading was characterized by a lack of buying interest, driven by a tug-of-war between falling Treasury yields and a rising U.S. Dollar Index.\n\nThe “Magnificent 7” tech stocks saw mixed performance, with Meta Platforms, Nvidia, and Microsoft experiencing substantial losses, while Tesla rose sharply. The Utilities sector provided a rare positive, offering investors a defensive haven. Traders are anticipating a potential “rate-hike blitz” by global central banks and will be closely monitoring the UK’s inflation data release tomorrow. The market’s focus remains on the dollar’s reaction to these interest rate changes.",
+    "latestSummary": "Stocks experienced a significant downturn on Tuesday, December 15, 2026, with the S&P 500, Dow Jones, and Nasdaq 100 all closing at their daily lows. The Dow fell 786 points, the S&P 500 dropped 91 points, and the Nasdaq retreated 223 points. Market anxiety was reflected in a substantial increase in the VIX, reaching 25.38.\n\nThe market’s decline was primarily driven by uncertainty surrounding anticipated interest rate hikes by central banks globally. A dip in the 10-Year Treasury yield to 4.84% exacerbated concerns. The energy sector led the decline, influenced by a nearly 2% drop in crude oil prices, signaling worries about slowing global economic growth. Financial stocks also suffered, and Nvidia was the most significant decliner.\n\nDespite the overall negative trend, Tesla rose 1% while other Big Tech companies like Microsoft, Apple, and Alphabet declined. Investors anticipate further market movement based on global central bank announcements.",
     "tags": [
       "PostMarket",
       "Earnings",
       "TechnicalAnalysis",
       "Finance"
     ],
-    "lastUpdated": "12/14/2026"
+    "lastUpdated": "12/15/2026"
   },
   {
     "id": "geopolitical-updates",
