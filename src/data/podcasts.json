@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s Project Horizon, an autonomous reasoning AI, is causing disruption in the software engineering market, capable of executing complex tasks without human intervention. Google DeepMind’s breakthrough in energy-efficient language model inference – a 40% reduction in compute – will accelerate the deployment of AI on edge devices. TSMC’s early commercial production of 1.4-nanometer chips is alleviating bottlenecks in AI accelerator development.\n\nIn financial markets, the Federal Reserve maintained its interest rates amid persistent inflation, driving investment towards infrastructure and energy sectors. A private equity consortium launched a hostile bid for a major data center provider, reflecting the high demand for AI-supporting physical assets. The automotive industry is facing supply chain challenges with specialized sensors for autonomous vehicles.\n\nGeopolitically, tensions in the South China Sea are rising due to autonomous drone incidents, prompting calls for international regulations on AI-enabled military hardware. The European Commission is investigating AI research labs’ data sharing practices, and a desalination breakthrough utilizing AI-optimized membranes is being hailed as a climate adaptation model in the Middle East.",
+    "latestSummary": "OpenAI’s Orion-Prime AI model, boasting a 40% improvement in logic tasks and autonomous agent workflows, alongside Google DeepMind’s 30% reduction in neural network training compute, are reshaping the AI landscape. A new industry standard for optical interconnects finalized by Nvidia and TSMC promises to unlock massive, unified supercomputing fabrics.\n\nThe Federal Reserve’s hawkish interest rate stance triggered a sharp decline in semiconductor stocks, while the energy sector rose due to increased demand for AI data center power. A $12 billion acquisition of a cybersecurity firm by a major cloud provider highlights concerns about protecting AI infrastructure.\n\nGeopolitical tensions escalated with cyberattacks targeting Eastern European energy infrastructure, prompting a UN Security Council meeting. Simultaneously, a new regional trade agreement focused on ethical AI governance was ratified in Southeast Asia, and the EU announced a subsidy initiative for sovereign cloud infrastructure, reflecting a global push for digital sovereignty.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/14/2026"
+    "lastUpdated": "12/15/2026"
   },
   {
     "id": "overnight-market-brief",
