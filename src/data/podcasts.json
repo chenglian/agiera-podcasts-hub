@@ -33,14 +33,14 @@
     "title": "Post-market Recap",
     "playlistId": "PLGCn6qEqsSjsQB6YQo3dbb3bpyWZ0t5FC",
     "description": "Did the market \"rally into the close\" or \"fade the open\"? The Post-Market Recap goes beyond the green and red arrows to analyze the structure of the trading day. This daily briefing dissects the inter-market correlations that drove the session.\nEvery afternoon, we cover:\nMacro Causality: Connecting the dots between the 10-Year Yield, the Dollar Index, and Equities.\nTech & AI Pulse: A dedicated segment on the semiconductor ecosystem and Big Tech performance.\nMarket Breadth: Analyzing Volatility (VIX) and Sector Rotation to gauge genuine institutional sentiment.\nClosing Catalysts: Identifying the specific news and data that triggered late-day reversals.",
-    "latestSummary": "Stocks experienced a significant downturn on Tuesday, December 15, 2026, with the S&P 500, Dow Jones, and Nasdaq 100 all closing at their daily lows. The Dow fell 786 points, the S&P 500 dropped 91 points, and the Nasdaq retreated 223 points. Market anxiety was reflected in a substantial increase in the VIX, reaching 25.38.\n\nThe market’s decline was primarily driven by uncertainty surrounding anticipated interest rate hikes by central banks globally. A dip in the 10-Year Treasury yield to 4.84% exacerbated concerns. The energy sector led the decline, influenced by a nearly 2% drop in crude oil prices, signaling worries about slowing global economic growth. Financial stocks also suffered, and Nvidia was the most significant decliner.\n\nDespite the overall negative trend, Tesla rose 1% while other Big Tech companies like Microsoft, Apple, and Alphabet declined. Investors anticipate further market movement based on global central bank announcements.",
+    "latestSummary": "Tech stocks led a market rally on Wednesday, December 16, 2026, as the S&P 500 and Nasdaq 100 surged, driven by a “buy the dip” strategy despite rising interest rates. The Nasdaq jumped 2% while the S&P 500 gained 1.2%, and the Dow Jones rose 203 points. Investor confidence, indicated by a 6.5% drop in the VIX, signaled a decrease in market anxiety.\n\nThe 10-year Treasury yield increased to 4.89%, typically negatively impacting tech stocks, but investors disregarded this, boosting tech giants like Nvidia and Meta significantly.  Oil prices rose 3.6% to $78.82, potentially impacting consumer fuel costs.\n\nWithin the “Magnificent 7,” Nvidia and Meta led the gains, while Apple, Amazon, and Tesla experienced declines.  Market observers are monitoring the strengthening dollar and the Federal Reserve’s rate policy decisions.  Tomorrow’s economic data releases regarding the housing market and regional manufacturing will be closely watched for further insights into the economy’s trajectory.",
     "tags": [
       "PostMarket",
       "Earnings",
       "TechnicalAnalysis",
       "Finance"
     ],
-    "lastUpdated": "12/15/2026"
+    "lastUpdated": "12/16/2026"
   },
   {
     "id": "geopolitical-updates",
