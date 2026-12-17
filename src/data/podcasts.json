@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new Horizon AI architecture, achieving a 40% reduction in latency for complex tasks, is reshaping enterprise autonomous agents. Google DeepMind’s breakthrough in neural architecture search promises to accelerate AI deployment on edge devices. A new optical interconnect standard, spearheaded by semiconductor manufacturers, is poised to unlock the potential of trillion-parameter models.\n\nThe Federal Reserve’s shift to a higher neutral rate due to AI-driven productivity has triggered a rotation in equity portfolios toward industrial firms. Simultaneously, the energy sector is adjusting forecasts due to AI-optimized grid management. A major telecom firm’s acquisition of a cybersecurity firm specializing in AI training data protection reflects the growing importance of data integrity.\n\nGeopolitical tensions in the South China Sea escalated with autonomous drone incidents, demanding international regulations. The European Commission finalized AI regulatory guidelines for public infrastructure, addressing algorithmic bias and security. Finally, a significant fusion energy breakthrough in France offers a potential pathway to powering the digital economy.",
+    "latestSummary": "OpenAI’s new Horizon autonomous agent framework is driving a shift in AI development, achieving a 40% increase in task completion accuracy for complex projects. Nvidia’s Blackwell chip architecture is optimizing low-latency inference for edge computing, particularly in robotics and autonomous vehicles. A research consortium has established a new safety protocol for frontier model training, responding to increased regulatory pressure regarding transparency and safety guardrails.\n\nU.S. inflation data is fueling speculation of a Federal Reserve interest rate hold, while massive capital expenditures by cloud providers highlight the dominance of AI infrastructure investment. Oil prices have stabilized due to increased Permian Basin production, and financial institutions are consolidating AI research divisions for risk management.\n\nGlobally, the G20 is addressing the regulation of emerging technologies, particularly autonomous weapons systems. Trade negotiations between the EU and Southeast Asia are ongoing, and maritime security remains a priority in the Indo-Pacific region. Humanitarian organizations are raising concerns about climate-related migration and advocating for increased funding for sustainable infrastructure.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/16/2026"
+    "lastUpdated": "12/17/2026"
   },
   {
     "id": "overnight-market-brief",
