@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new Horizon autonomous agent framework is driving a shift in AI development, achieving a 40% increase in task completion accuracy for complex projects. Nvidia’s Blackwell chip architecture is optimizing low-latency inference for edge computing, particularly in robotics and autonomous vehicles. A research consortium has established a new safety protocol for frontier model training, responding to increased regulatory pressure regarding transparency and safety guardrails.\n\nU.S. inflation data is fueling speculation of a Federal Reserve interest rate hold, while massive capital expenditures by cloud providers highlight the dominance of AI infrastructure investment. Oil prices have stabilized due to increased Permian Basin production, and financial institutions are consolidating AI research divisions for risk management.\n\nGlobally, the G20 is addressing the regulation of emerging technologies, particularly autonomous weapons systems. Trade negotiations between the EU and Southeast Asia are ongoing, and maritime security remains a priority in the Indo-Pacific region. Humanitarian organizations are raising concerns about climate-related migration and advocating for increased funding for sustainable infrastructure.",
+    "latestSummary": "OpenAI’s Horizon autonomous agent framework is driving a significant shift in AI, boasting a 40% increase in task completion accuracy compared to previous models. Simultaneously, Google DeepMind’s energy-efficient long-context reasoning architecture addresses concerns about LLM scaling. The semiconductor sector is benefiting from TSMC’s accelerated two-nanometer production, fueling the development of AI accelerators.\n\nGlobal markets are reacting to cooling inflation data, prompting a shift towards AI infrastructure investments. A major cloud service provider partnership signals a defensive move against independent agentic platforms. The energy sector faces volatility due to fluctuating oil prices, impacting data center operational margins.\n\nInternationally, cyber-security incidents in Eastern Europe have triggered a UN Security Council meeting and prompted the EU to finalize strict liability requirements for autonomous agents. A new trade agreement focused on rare earth minerals and computing components was also signed between major economies.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/17/2026"
+    "lastUpdated": "12/18/2026"
   },
   {
     "id": "overnight-market-brief",
