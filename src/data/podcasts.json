@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s Horizon autonomous agent framework is driving a significant shift in AI, boasting a 40% increase in task completion accuracy compared to previous models. Simultaneously, Google DeepMind’s energy-efficient long-context reasoning architecture addresses concerns about LLM scaling. The semiconductor sector is benefiting from TSMC’s accelerated two-nanometer production, fueling the development of AI accelerators.\n\nGlobal markets are reacting to cooling inflation data, prompting a shift towards AI infrastructure investments. A major cloud service provider partnership signals a defensive move against independent agentic platforms. The energy sector faces volatility due to fluctuating oil prices, impacting data center operational margins.\n\nInternationally, cyber-security incidents in Eastern Europe have triggered a UN Security Council meeting and prompted the EU to finalize strict liability requirements for autonomous agents. A new trade agreement focused on rare earth minerals and computing components was also signed between major economies.",
+    "latestSummary": "The artificial intelligence landscape is rapidly evolving with OpenAI’s Project Orion demonstrating advanced multi-step planning capabilities and Anthropic’s new safety framework addressing model drift concerns. Google DeepMind’s breakthrough in protein folding signals a shift toward AI’s role in scientific discovery.\n\nIn business, the Federal Reserve’s hawkish monetary policy signals have triggered market volatility, impacting high-growth tech stocks and driving consolidation within the semiconductor industry due to impending export controls. Profit margins are shrinking amid rising AI infrastructure and energy costs.\n\nGeopolitical tensions are escalating following cyberattacks in Eastern Europe, prompting a security council meeting and debates about digital warfare. The climate summit in Geneva has stalled due to funding disagreements for developing nations’ green energy transitions. Simultaneously, the humanitarian situation in the Horn of Africa worsens due to extreme weather, demanding increased international aid.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/18/2026"
+    "lastUpdated": "12/19/2026"
   },
   {
     "id": "overnight-market-brief",
