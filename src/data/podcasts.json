@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s Orion-X reasoning model and Google DeepMind’s energy-efficient inference architecture are driving significant shifts in the AI landscape. Orion-X’s focus on long-horizon task completion is challenging traditional chat interfaces, while DeepMind’s breakthrough promises to reduce data center power consumption. Simultaneously, a new decentralized training protocol is emerging, potentially disrupting the dominance of major hyperscalers.\n\nIn business, market volatility reflects investor reactions to these AI advancements, particularly impacting cloud providers and the semiconductor sector as supply chain constraints ease. A major bank’s integration of an autonomous AI compliance officer highlights the growing automation of regulatory processes. Venture capital is increasingly focused on vertical-specific AI applications.\n\nGlobally, escalating cyber-security tensions in Eastern Europe, linked to state-sponsored AI-driven attacks, prompted a G7 meeting to establish AI-enabled cyber defense frameworks. The climate summit reached a tentative agreement on regulating energy-intensive computing facilities, and autonomous drone fleets are being utilized to address the humanitarian crisis in the Horn of Africa. These developments demonstrate the complex interplay between technology, geopolitics, and global challenges.",
+    "latestSummary": "OpenAI’s new Horizon autonomous agent framework is gaining traction among enterprise partners, demonstrating a 40% increase in reliability for long-term planning. Simultaneously, Anthropic’s research into mechanistic interpretability offers real-time monitoring of AI reasoning, addressing transparency concerns. TSMC’s announcement of a new manufacturing process for AI inference chips, reducing power consumption by 30%, is also significant, signaling a shift toward hardware optimization and on-device intelligence.\n\nIn financial markets, volatility persists due to slightly higher-than-expected Eurozone inflation, prompting a hawkish outlook from the ECB. US tech stocks are diverging, with cloud infrastructure holding strong while consumer digital services struggle. Energy markets are rising due to Middle East supply chain disruptions.\n\nGeopolitically, tensions in the South China Sea have escalated, demanding de-escalation. The UN is addressing the humanitarian crisis in the Horn of Africa and debating climate-resilient infrastructure funding. Finally, Brazil has introduced legislation regulating biometric surveillance, sparking debate about privacy and public safety.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/22/2026"
+    "lastUpdated": "12/23/2026"
   },
   {
     "id": "overnight-market-brief",
