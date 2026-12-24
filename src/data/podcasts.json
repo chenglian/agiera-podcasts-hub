@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new Horizon autonomous agent framework is gaining traction among enterprise partners, demonstrating a 40% increase in reliability for long-term planning. Simultaneously, Anthropic’s research into mechanistic interpretability offers real-time monitoring of AI reasoning, addressing transparency concerns. TSMC’s announcement of a new manufacturing process for AI inference chips, reducing power consumption by 30%, is also significant, signaling a shift toward hardware optimization and on-device intelligence.\n\nIn financial markets, volatility persists due to slightly higher-than-expected Eurozone inflation, prompting a hawkish outlook from the ECB. US tech stocks are diverging, with cloud infrastructure holding strong while consumer digital services struggle. Energy markets are rising due to Middle East supply chain disruptions.\n\nGeopolitically, tensions in the South China Sea have escalated, demanding de-escalation. The UN is addressing the humanitarian crisis in the Horn of Africa and debating climate-resilient infrastructure funding. Finally, Brazil has introduced legislation regulating biometric surveillance, sparking debate about privacy and public safety.",
+    "latestSummary": "OpenAI’s Horizon autonomous agent framework has dramatically increased task completion rates in software engineering and data analysis, marking a shift to operational AI. Simultaneously, Anthropic released a security-focused Claude architecture to combat prompt injection attacks, addressing concerns among Fortune 500 companies. Researchers at MIT developed neuromorphic chips reducing AI inference energy consumption by nearly sixty percent, potentially revolutionizing AI scaling.\n\nGlobal markets are cautiously optimistic due to stabilized semiconductor supply chains, particularly for AI accelerators. Investment banks are adopting AI-driven risk assessment models, projected to reduce default rates by twelve percent. However, automation is impacting white-collar hiring, specifically entry-level analyst roles.\n\nDiplomatically, Europe finalized a cybersecurity pact for energy grids in response to cyber-attacks, and Asia established a cross-border data governance framework. International negotiations are progressing on autonomous maritime vessel regulations, reflecting the growing integration of AI in global logistics.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/23/2026"
+    "lastUpdated": "12/24/2026"
   },
   {
     "id": "overnight-market-brief",
