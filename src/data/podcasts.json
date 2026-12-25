@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s Horizon autonomous agent framework has dramatically increased task completion rates in software engineering and data analysis, marking a shift to operational AI. Simultaneously, Anthropic released a security-focused Claude architecture to combat prompt injection attacks, addressing concerns among Fortune 500 companies. Researchers at MIT developed neuromorphic chips reducing AI inference energy consumption by nearly sixty percent, potentially revolutionizing AI scaling.\n\nGlobal markets are cautiously optimistic due to stabilized semiconductor supply chains, particularly for AI accelerators. Investment banks are adopting AI-driven risk assessment models, projected to reduce default rates by twelve percent. However, automation is impacting white-collar hiring, specifically entry-level analyst roles.\n\nDiplomatically, Europe finalized a cybersecurity pact for energy grids in response to cyber-attacks, and Asia established a cross-border data governance framework. International negotiations are progressing on autonomous maritime vessel regulations, reflecting the growing integration of AI in global logistics.",
+    "latestSummary": "The AGI Era briefing for December 25, 2026, focuses on key developments across technology, business, and global affairs. Anthropic’s new autonomous agent framework is poised to revolutionize software development, potentially reducing maintenance costs by 40%. OpenAI’s updated safety protocols address misinformation risks, utilizing cryptographic watermarking. NVIDIA’s breakthrough in data center chip interconnect speeds will dramatically accelerate large language model training.\n\nIn business, cautious optimism prevails in the markets following the Federal Reserve’s interest rate stabilization announcement. A major cloud provider is pursuing the acquisition of an AI-chip design firm, aiming for supply chain integration. Increased volatility in the energy sector stems from the demand for power by hyperscale data centers.\n\nGlobally, diplomatic efforts are underway to establish an international framework for autonomous systems, particularly concerning critical infrastructure. Regional tensions in the Middle East are driving supply chain security adjustments. Finally, international climate monitoring agencies are urging global cooperation to manage the environmental impact of AI infrastructure, highlighting the potential for undermining climate goals without standardized energy efficiency metrics.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/24/2026"
+    "lastUpdated": "12/25/2026"
   },
   {
     "id": "overnight-market-brief",
