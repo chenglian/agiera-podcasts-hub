@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "The AGI Era briefing for December 25, 2026, focuses on key developments across technology, business, and global affairs. Anthropic’s new autonomous agent framework is poised to revolutionize software development, potentially reducing maintenance costs by 40%. OpenAI’s updated safety protocols address misinformation risks, utilizing cryptographic watermarking. NVIDIA’s breakthrough in data center chip interconnect speeds will dramatically accelerate large language model training.\n\nIn business, cautious optimism prevails in the markets following the Federal Reserve’s interest rate stabilization announcement. A major cloud provider is pursuing the acquisition of an AI-chip design firm, aiming for supply chain integration. Increased volatility in the energy sector stems from the demand for power by hyperscale data centers.\n\nGlobally, diplomatic efforts are underway to establish an international framework for autonomous systems, particularly concerning critical infrastructure. Regional tensions in the Middle East are driving supply chain security adjustments. Finally, international climate monitoring agencies are urging global cooperation to manage the environmental impact of AI infrastructure, highlighting the potential for undermining climate goals without standardized energy efficiency metrics.",
+    "latestSummary": "OpenAI’s Horizon architecture and Google DeepMind’s neuro-symbolic integration represent major advancements in AI, aiming to improve reasoning speed and reliability, respectively. NVIDIA and TSMC’s standardization of photonic interconnects promises to dramatically increase data center training speeds.\n\nIn financial markets, investors are shifting towards infrastructure stocks following these technological breakthroughs. The Federal Reserve maintains its data-dependent interest rate policy stance, noting increased AI-driven productivity. A significant cloud storage consolidation occurred with a cybersecurity firm acquisition, reflecting a trend of cloud providers integrating security into their offerings.\n\nGlobally, the G7 nations are negotiating a unified digital watermarking standard for synthetic media to combat disinformation. A new maritime communication protocol utilizing AI-assisted traffic management was established in the South China Sea, and the European Union launched a regulatory sandbox for autonomous transport systems, potentially accelerating the deployment of driverless freight.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/25/2026"
+    "lastUpdated": "12/26/2026"
   },
   {
     "id": "overnight-market-brief",
