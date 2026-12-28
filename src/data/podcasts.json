@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s deployment of the Horizon autonomous agent framework is a key development, with early successes in supply chain logistics and software debugging signaling a shift towards operational AI. Google DeepMind’s breakthrough in energy-efficient inference promises to alleviate data center power constraints, while TSMC’s new semiconductor manufacturing process will sustain AI hardware performance.\n\nIn business, cautious optimism is driving global indices as tech companies, particularly cloud providers, report strong revenue growth fueled by enterprise adoption of agentic AI. A major European banking merger is underway to compete with fintech giants, and volatility in rare earth metals is prompting a search for synthetic alternatives.\n\nGlobally, diplomatic efforts are intensifying in the Middle East to stabilize energy security and trade, and Europe is implementing new digital governance regulations for high-risk AI systems. Finally, a coalition of South American nations has signed an agreement to develop regional green hydrogen infrastructure, reflecting a broader geopolitical realignment focused on technological sovereignty and resource management.",
+    "latestSummary": "OpenAI’s new Horizon autonomous agent architecture is significantly boosting task completion rates in coding and data analysis, while Nvidia’s photonic interconnect technology reduces energy consumption in AI model training by nearly 30%. A critical security vulnerability in open-source large language models has also been identified, prompting immediate patching to prevent data exfiltration.\n\nThe Federal Reserve announced a recalibration of monetary policy, shifting liquidity management towards firms supporting high-compute AI workloads, reflecting the rapid integration of autonomous agents into finance. Simultaneously, the energy sector faces volatility due to surging electricity demand from data centers.\n\nGeopolitical tensions escalated in the South China Sea following an incident involving autonomous navigation systems, prompting protests and concerns about AI-driven military hardware. The European Commission convened a summit to discuss the digital sovereignty act, restricting foreign AI influence on critical infrastructure. Synthetic media disinformation campaigns are complicating negotiations in the Middle East, demanding a unified approach to digital verification.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/27/2026"
+    "lastUpdated": "12/28/2026"
   },
   {
     "id": "overnight-market-brief",
