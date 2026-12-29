@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new Horizon autonomous agent architecture is significantly boosting task completion rates in coding and data analysis, while Nvidia’s photonic interconnect technology reduces energy consumption in AI model training by nearly 30%. A critical security vulnerability in open-source large language models has also been identified, prompting immediate patching to prevent data exfiltration.\n\nThe Federal Reserve announced a recalibration of monetary policy, shifting liquidity management towards firms supporting high-compute AI workloads, reflecting the rapid integration of autonomous agents into finance. Simultaneously, the energy sector faces volatility due to surging electricity demand from data centers.\n\nGeopolitical tensions escalated in the South China Sea following an incident involving autonomous navigation systems, prompting protests and concerns about AI-driven military hardware. The European Commission convened a summit to discuss the digital sovereignty act, restricting foreign AI influence on critical infrastructure. Synthetic media disinformation campaigns are complicating negotiations in the Middle East, demanding a unified approach to digital verification.",
+    "latestSummary": "OpenAI’s new autonomous agent framework, Horizon, is significantly boosting AI task completion accuracy, particularly in coding and data analysis. Google DeepMind’s breakthrough in energy-efficient inference is also a key development, potentially enabling AI on edge devices. TSMC’s full capacity operation of its two-nanometer production lines is crucial for AI accelerator hardware, driving increased investment from cloud providers.\n\nIn business, cautious market sentiment is driven by slightly higher-than-expected Eurozone inflation, impacting the ECB’s rate cut plans. Increased liquidity demand is occurring as investment banks rebalance portfolios following tech sector volatility. The energy sector is seeing activity due to OPEC+ production adjustments, and companies with AI-driven efficiency are outperforming peers in margin expansion.\n\nGlobally, diplomatic efforts are underway to stabilize Red Sea trade routes, and a new digital trade framework is being finalized in East Asia. Simultaneously, major economies are accelerating coal phase-out timelines, a move under scrutiny due to rising electricity demand from data centers and AI infrastructure.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/28/2026"
+    "lastUpdated": "12/29/2026"
   },
   {
     "id": "overnight-market-brief",
