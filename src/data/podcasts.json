@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new autonomous agent framework, Horizon, is significantly boosting AI task completion accuracy, particularly in coding and data analysis. Google DeepMind’s breakthrough in energy-efficient inference is also a key development, potentially enabling AI on edge devices. TSMC’s full capacity operation of its two-nanometer production lines is crucial for AI accelerator hardware, driving increased investment from cloud providers.\n\nIn business, cautious market sentiment is driven by slightly higher-than-expected Eurozone inflation, impacting the ECB’s rate cut plans. Increased liquidity demand is occurring as investment banks rebalance portfolios following tech sector volatility. The energy sector is seeing activity due to OPEC+ production adjustments, and companies with AI-driven efficiency are outperforming peers in margin expansion.\n\nGlobally, diplomatic efforts are underway to stabilize Red Sea trade routes, and a new digital trade framework is being finalized in East Asia. Simultaneously, major economies are accelerating coal phase-out timelines, a move under scrutiny due to rising electricity demand from data centers and AI infrastructure.",
+    "latestSummary": "OpenAI’s new Horizon AI architecture, achieving 40% latency reduction, is being integrated into the enterprise API tier, targeting industrial automation. A significant shift reveals synthetic data now comprises nearly 35% of frontier model training, raising concerns about model drift. TSMC’s 1.4-nanometer production lines are fully booked by major cloud providers through 2027, securing critical infrastructure for next-generation AI.\n\nThe Federal Reserve’s surprise policy shift signaling a “higher-for-longer” interest rate environment triggered moderate volatility in equity markets. The finalized merger of two European energy conglomerates focuses on grid-scale battery storage and hydrogen infrastructure, responding to data center energy demands. Record venture capital investment in robotics, exceeding $1.5 billion, is targeting embodied AI integration in manufacturing.\n\nGeopolitical tensions escalated in the South China Sea with the deployment of autonomous surveillance drones, prompting a UN Security Council meeting. The EU ratified the Digital Sovereignty Act, mandating local data residency for critical infrastructure. Finally, a breakthrough in lithium extraction technology promises increased output and reduced water consumption in South America, stabilizing the EV battery supply chain.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/29/2026"
+    "lastUpdated": "12/30/2026"
   },
   {
     "id": "overnight-market-brief",
