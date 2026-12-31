@@ -33,14 +33,14 @@
     "title": "Post-market Recap",
     "playlistId": "PLGCn6qEqsSjsQB6YQo3dbb3bpyWZ0t5FC",
     "description": "Did the market \"rally into the close\" or \"fade the open\"? The Post-Market Recap goes beyond the green and red arrows to analyze the structure of the trading day. This daily briefing dissects the inter-market correlations that drove the session.\nEvery afternoon, we cover:\nMacro Causality: Connecting the dots between the 10-Year Yield, the Dollar Index, and Equities.\nTech & AI Pulse: A dedicated segment on the semiconductor ecosystem and Big Tech performance.\nMarket Breadth: Analyzing Volatility (VIX) and Sector Rotation to gauge genuine institutional sentiment.\nClosing Catalysts: Identifying the specific news and data that triggered late-day reversals.",
-    "latestSummary": "The markets experienced a negative close on December 30, 2026, driven by a stronger dollar and increased investor caution. The S&P 500 decreased by 0.8%, the Nasdaq 100 fell 0.7%, and the Dow Jones Industrial Average dropped nearly 1%, closing at 49,962. The VIX, indicating market fear, rose 8%.\n\nThe dollar’s strength, fueled by expectations of continued Federal Reserve interest rates, was the primary factor. Despite a flat 10-Year Treasury yield, persistent inflation concerns dampened market enthusiasm. Sectors like Utilities suffered, falling 1.35%.\n\nBig Tech saw mixed performance; Nvidia and Meta declined significantly, while Apple, Alphabet, and Tesla experienced losses. Microsoft gained slightly, and Tesla rose nearly 0.9%. Oil prices remained steady at $77.07 a barrel despite rising crude inventories. Trading volume was light due to the holiday period, potentially leading to volatile movements. Investors will be watching for further Fed commentary and economic data tomorrow.",
+    "latestSummary": "The final trading day of 2026 concluded with significant losses across major indices, reflecting investor concerns about persistently high interest rates. The S&P 500, Nasdaq 100, and Dow Jones Industrial Average all experienced declines, with the Dow falling the most at 0.9%. Heavy trading volume in the Dow indicated decisive portfolio adjustments ahead of the holiday break.\n\nThe bond market’s performance was the primary driver, with the 10-year Treasury yield rising to 5.20%, exerting downward pressure on rate-sensitive sectors like technology and utilities. The Magnificent Seven stocks saw mixed results, with Nvidia, Microsoft, and Apple declining while Tesla gained. Simultaneously, the U.S. Dollar Index reached its strongest level since 2014, further impacting global markets.\n\nThe market will be closed for the New Year’s holiday, with attention shifting to upcoming economic data for 2027, particularly inflation and labor market indicators, as investors await the Federal Reserve’s next moves.",
     "tags": [
       "PostMarket",
       "Earnings",
       "TechnicalAnalysis",
       "Finance"
     ],
-    "lastUpdated": "12/30/2026"
+    "lastUpdated": "12/31/2026"
   },
   {
     "id": "geopolitical-updates",
