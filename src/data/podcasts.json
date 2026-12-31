@@ -4,7 +4,7 @@
     "title": "Brush Up: The 5-Minute Daily News - AI/Tech, Biz, World",
     "playlistId": "PLGCn6qEqsSjtAEtBwkFuunnZczFZvWrWv",
     "description": "Your definitive morning intelligence download. Every day shortly after 7:00 AM EST, we bypass the noise to deliver the critical shifts in AI, Global Business, and Macroeconomics that define the modern landscape. Brush up on the news while you brush up your smile.",
-    "latestSummary": "OpenAI’s new Horizon AI architecture, achieving 40% latency reduction, is being integrated into the enterprise API tier, targeting industrial automation. A significant shift reveals synthetic data now comprises nearly 35% of frontier model training, raising concerns about model drift. TSMC’s 1.4-nanometer production lines are fully booked by major cloud providers through 2027, securing critical infrastructure for next-generation AI.\n\nThe Federal Reserve’s surprise policy shift signaling a “higher-for-longer” interest rate environment triggered moderate volatility in equity markets. The finalized merger of two European energy conglomerates focuses on grid-scale battery storage and hydrogen infrastructure, responding to data center energy demands. Record venture capital investment in robotics, exceeding $1.5 billion, is targeting embodied AI integration in manufacturing.\n\nGeopolitical tensions escalated in the South China Sea with the deployment of autonomous surveillance drones, prompting a UN Security Council meeting. The EU ratified the Digital Sovereignty Act, mandating local data residency for critical infrastructure. Finally, a breakthrough in lithium extraction technology promises increased output and reduced water consumption in South America, stabilizing the EV battery supply chain.",
+    "latestSummary": "OpenAI’s new agentic framework is dramatically increasing task completion rates in corporate automation, reaching a 40% boost over previous iterations. Simultaneously, Google DeepMind’s research on energy-efficient neural architecture search has reduced the computational overhead of large language models by nearly 30%, addressing environmental concerns. A new hardware standard for high-bandwidth memory interconnects is also accelerating the training of trillion-parameter models.\n\nGlobally, cautious trading reflects rising Eurozone inflation, leading to speculation of continued hawkish monetary policy by the ECB. The US technology sector is consolidating with mid-cap cloud infrastructure mergers, prioritizing profitability. Energy sector volatility due to maritime supply disruptions is also a key concern.\n\nDiplomatically, heightened tensions in the South China Sea are prompting calls for maritime security protocols. A major trade agreement in South America is fostering regional integration and shifting supply chains. Finally, international health organizations are issuing pandemic preparedness guidelines, emphasizing decentralized medical supply manufacturing.",
     "tags": [
       "AI",
       "AGI",
@@ -12,7 +12,7 @@
       "Market News",
       "Global News"
     ],
-    "lastUpdated": "12/30/2026"
+    "lastUpdated": "12/31/2026"
   },
   {
     "id": "overnight-market-brief",
